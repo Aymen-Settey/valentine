@@ -51,7 +51,7 @@ export default function VerificationGrid({ onVerify }: VerificationGridProps) {
                         className={`relative aspect-square cursor-pointer overflow-hidden rounded-sm border-2 transition-all duration-300 ${selected.has(i) ? 'border-[#D4AF37] shadow-[0_0_15px_#D4AF37]' : 'border-transparent'}`}
                     >
                         <motion.img
-                            src="/PDP.png"
+                            src="/leo.png"
                             alt="Valentine"
                             className="w-full h-full object-cover"
                             whileHover={{ scale: 1.1 }}
@@ -74,8 +74,8 @@ export default function VerificationGrid({ onVerify }: VerificationGridProps) {
                     onClick={handleVerify}
                     disabled={selected.size !== totalPhotos}
                     className={`w-full py-4 text-xl font-playfair font-bold uppercase tracking-widest transition-all duration-300 rounded ${selected.size === totalPhotos
-                            ? 'bg-[#5D0E11] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#5D0E11] shadow-lg'
-                            : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+                        ? 'bg-[#5D0E11] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#5D0E11] shadow-lg'
+                        : 'bg-gray-300 text-gray-500 cursor-not-allowed'
                         }`}
                 >
                     Verify
